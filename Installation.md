@@ -42,6 +42,24 @@ Point it at port 8080 of the `starbooru` service, and keep these in mind:
 - **Upload size:** the server allows 512 MiB by default (`STARBOORU_MAX_UPLOAD_MB`). Your proxy's own limit applies too, so raise it to match. Cloudflare's free plan stops at 100 MB.
 - **Client addresses:** `docker-compose.yml` sets `STARBOORU_TRUST_PROXY=true`, which is right only if your proxy sets `X-Forwarded-For`. Sign-in limits rely on it.
 
+## Server package
+
+[Releases](https://github.com/FilipNone/StarBooru/releases) has the server for 64-bit Linux, with the web app inside. It runs on Ubuntu 22.04 or anything newer. You need PostgreSQL 13 or newer and the `ca-certificates` package, which most systems already have and without which importing from web addresses stays off.
+
+```sh
+tar -xzf starbooru-server-*-linux-x86_64.tar.gz
+cd starbooru-server-*-linux-x86_64
+
+export DATABASE_URL=postgres://starbooru:password@127.0.0.1:5432/starbooru
+export STARBOORU_SECRET=at-least-32-characters-kept-the-same
+export STARBOORU_DATA_DIR=/var/lib/starbooru
+STARBOORU_WEB_DIR=$PWD/web ./starbooru-server
+```
+
+Open http://localhost:8080 and create an account: the first one becomes admin. The other settings and the optional tools are the same as [without Docker](#without-docker).
+
+The package doesn't include the built-in AI models. To use them, install with [Docker](#docker). AI through an API works either way.
+
 ## Without Docker
 
 You need PostgreSQL 13 or newer, Rust 1.88 or newer, and the Dioxus CLI:

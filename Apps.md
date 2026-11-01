@@ -2,22 +2,32 @@ The web, desktop and Android apps are the same code, so they have the same featu
 
 ## Getting the apps
 
-The first release isn't out yet, so for now the apps are built from source. You need Rust, the Dioxus CLI and, for each platform, the tools listed in [docs/development.md](https://github.com/FilipNone/StarBooru/blob/main/docs/development.md).
+Download the app for your system from [Releases](https://github.com/FilipNone/StarBooru/releases):
+
+| System | File |
+|---|---|
+| Windows | `.msi` |
+| macOS (Apple silicon) | `.dmg` |
+| Linux (Debian, Ubuntu) | `.deb` |
+| Android (64-bit ARM) | `.apk` |
+
+There is no iOS app. On other Linux distributions, build the app yourself as shown below.
+
+The Windows and macOS builds aren't code-signed, so the system warns you before opening them:
+
+- **Windows:** on the SmartScreen prompt, choose **More info**, then **Run anyway**.
+- **macOS:** after the first attempt to open the app, go to **System Settings**, **Privacy & Security**, and choose **Open Anyway**.
+
+On Android, allow your browser or file manager to install apps when it asks. A release can't replace a build you made yourself, so uninstall that one first.
+
+To build the apps yourself you need Rust, the Dioxus CLI and, for each platform, the tools listed in [docs/development.md](https://github.com/FilipNone/StarBooru/blob/main/docs/development.md):
 
 ```sh
 dx bundle --desktop --release -p starbooru-app
 tools/brand/android-build.sh --release --target aarch64-linux-android
 ```
 
-The desktop command makes the installers for the system it runs on: `.deb` and `.AppImage` on Linux, `.msi` on Windows and `.dmg` on macOS.
-
-| Platform | State |
-|---|---|
-| Web | Used daily |
-| Linux desktop | Used daily |
-| Android | Run on Android 13, on a phone and in Waydroid |
-| Windows, macOS | Same code, but not run yet. Reports are welcome. |
-| iOS | No app |
+The desktop command makes the installers for the system it runs on.
 
 ## Connecting
 
