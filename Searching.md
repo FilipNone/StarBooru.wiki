@@ -64,7 +64,7 @@ The server also adds meta tags by itself, such as `lowres`, `highres`, `absurdre
 | `color:2060e0`, `color:#2060e0`, `color:26e` | Any colour, in hex |
 | `-color:red` | Pictures without this colour |
 
-The gallery also has a colour wheel with named swatches, and a post's colours in the viewer are swatches you can search with.
+The gallery also has a colour picker, with a wheel, a box for a hex value and named swatches, and a post's colours in the viewer are swatches you can search with.
 
 ## Text in images
 

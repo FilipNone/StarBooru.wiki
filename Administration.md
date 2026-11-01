@@ -34,6 +34,6 @@ See the [HTTP API](https://github.com/FilipNone/StarBooru/blob/main/docs/api.md)
 
 ## Your own account
 
-*Settings* also holds your theme, accent colour and language, your password, and a list of signed-in devices. Changing your password signs out your other devices.
+*Settings* also holds your theme, accent colour (a preset, or any colour from the picker's wheel or a hex value) and language, your password, and a list of signed-in devices. Changing your password signs out your other devices.
 
 Sign-ins are limited: after 10 failures in 15 minutes an account has to wait, even with the right password.
