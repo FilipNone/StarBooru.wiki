@@ -3,10 +3,10 @@
 Type terms separated by spaces, and a post has to match all of them. A query holds up to 40 terms. Inside the app, *Settings › Help and legal* has a cheat sheet with a box that explains any query as you type it.
 
 ```text
-blue_sky -cloud rating:g order:score
+blue_sky -cloud rating:safe order:score
 ```
 
-This finds posts with `blue_sky`, without `cloud`, rated general, best first.
+This finds posts with `blue_sky`, without `cloud`, rated safe, best first.
 
 ## Tags
 
@@ -26,8 +26,8 @@ If a tag doesn't exist, the search uses the closest one in use and a banner says
 
 | Term | Finds |
 |---|---|
-| `rating:g` | That rating: `g` general, `s` sensitive, `q` questionable, `e` explicit |
-| `rating:g rating:s` | Any of the listed ratings |
+| `rating:safe` | That rating: `safe`, `s` sensitive, `q` questionable, `e` explicit. `g` and `general` also mean safe |
+| `rating:safe rating:q` | Any of the listed ratings |
 | `-rating:e` | Any rating but this one |
 | `type:image`, `type:animation`, `type:video` | That kind of media |
 | `status:deleted` | Posts in the recycle bin |

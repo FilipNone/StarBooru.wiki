@@ -26,7 +26,7 @@ To move a whole library in one go, see [Importing a library](Importing).
 
 On the Upload tab, *Tags for all files* and *Rating* apply to the whole queue, and each file also has its own tag field. Then press *Upload*. You can leave the page while it runs: the Upload tab shows a count.
 
-Ratings are general, sensitive, questionable and explicit.
+Ratings are safe, sensitive, questionable and explicit.
 
 ## Duplicates
 
