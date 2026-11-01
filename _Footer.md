@@ -1,0 +1,1 @@
+StarBooru is released under [AGPL-3.0-or-later](https://github.com/FilipNone/StarBooru/blob/main/LICENSE). Found a mistake here? [Open an issue](https://github.com/FilipNone/StarBooru/issues/new/choose).
