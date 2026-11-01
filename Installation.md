@@ -2,7 +2,7 @@ StarBooru is one server and a PostgreSQL database. The server also serves the we
 
 ## Docker
 
-You need Docker with Compose. The image is built from the source on your machine, and the first build takes several minutes.
+You need Docker with Compose. The first start downloads the ready-made image, so nothing is compiled on your machine.
 
 ```sh
 git clone https://github.com/FilipNone/StarBooru.git
@@ -20,7 +20,7 @@ openssl rand -hex 32   # STARBOORU_SECRET
 Then start it:
 
 ```sh
-docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --build
+docker compose -f docker-compose.yml -f docker-compose.local.yml up -d
 ```
 
 Open http://localhost:8080 and choose *Create account*. The first account becomes the admin, and registration then closes unless you set `STARBOORU_ALLOW_REGISTRATION=true`.
@@ -93,17 +93,17 @@ The default image runs AI models on the processor. To use a card, add its overri
 
 ```sh
 # NVIDIA (CUDA): needs the NVIDIA Container Toolkit; adds about 3 GB
-docker compose -f docker-compose.yml -f docker-compose.nvidia.yml up -d --build
+docker compose -f docker-compose.yml -f docker-compose.nvidia.yml up -d
 
 # AMD, Intel, or NVIDIA through Vulkan
-docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d --build
+docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d
 ```
 
 This matters only for [AI features](AI-features), and StarBooru falls back to the processor if the card can't be used.
 
 ## Updating
 
-Pull the new code and start it again, or redeploy on Dokploy. Migrations run at startup, and the layout of your media doesn't change. [Back up](Backups) first when the release notes mention a migration.
+Run the same `docker compose … up -d` command again, or redeploy on Dokploy: both download the newest release. To stay on one version, set `STARBOORU_VERSION` in `.env` (for example `0.1.0-beta.1`). Migrations run at startup, and the layout of your media doesn't change. [Back up](Backups) first when the release notes mention a migration.
 
 ## All settings
 
