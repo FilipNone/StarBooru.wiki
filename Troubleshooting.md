@@ -6,7 +6,11 @@
 
 **A folder uploaded fewer files than it holds.** Only images and videos in [supported formats](Uploading#what-you-can-upload) are taken, and the notice counts what was skipped. A dropped folder adds nothing: use *Choose a folder* instead.
 
-**Big uploads fail.** Check `STARBOORU_MAX_UPLOAD_MB` and the limit of any proxy in front of the server. Cloudflare's free plan stops at 100 MB.
+**Big uploads fail.** Check `STARBOORU_MAX_UPLOAD_MB`. The apps send big files in pieces, so a proxy's limit on request size only matters for other tools that send a whole file at once.
+
+**Uploads crawl behind Cloudflare, in a browser.** Turn off *Speed › Protocol Optimization › HTTP/3 (with QUIC)* in Cloudflare's dashboard, then restart the browser, which remembers HTTP/3 for up to a day.
+
+**"This upload stopped."** The server restarted during the upload, or it sat idle for an hour. Upload the file again.
 
 **Uploads are refused for being over your storage limit.** An admin can raise the limit. Posts in the recycle bin count towards it, so emptying yours can also help.
 

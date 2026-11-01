@@ -39,7 +39,8 @@ To use another port, set `STARBOORU_PORT` in `.env`.
 
 Point it at port 8080 of the `starbooru` service, and keep these in mind:
 
-- **Upload size:** the server allows 512 MiB by default (`STARBOORU_MAX_UPLOAD_MB`). Your proxy's own limit applies too, so raise it to match. Cloudflare's free plan stops at 100 MB.
+- **Upload size:** the server allows 512 MiB by default (`STARBOORU_MAX_UPLOAD_MB`). The apps send big files in 2 MiB pieces, so your proxy's limit on request size doesn't get in their way, Cloudflare's 100 MB included.
+- **Cloudflare:** turn off *Speed › Protocol Optimization › HTTP/3 (with QUIC)*. Uploads over HTTP/3 through Cloudflare were measured at 80 to 220 KB/s, against about 20 MB/s without it on the same connection.
 - **Client addresses:** `docker-compose.yml` sets `STARBOORU_TRUST_PROXY=true`, which is right only if your proxy sets `X-Forwarded-For`. Sign-in limits rely on it.
 
 ## Server package

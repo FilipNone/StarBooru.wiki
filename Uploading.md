@@ -8,7 +8,7 @@
 | Animations | GIF |
 | Videos | MP4, WebM, MKV, MOV |
 
-Files are recognised by their content, not their name, so a picture saved without an extension still works. The largest upload is 512 MiB unless your admin changed it.
+Files are recognised by their content, not their name, so a picture saved without an extension still works. The largest upload is 512 MiB unless your admin changed it. Files over 2 MiB go up in pieces, several at a time on a fast connection, and a piece that fails is sent again. If the app closes, the upload starts over next time.
 
 Your original is kept exactly as it is. Big images also get a smaller copy for viewing, which is kept only if it saves a good amount of space.
 
