@@ -26,6 +26,8 @@
 
 **"Too many attempts."** After 10 failed sign-ins in 15 minutes, an account has to wait, even with the right password.
 
+**"This password is easy to guess."** A new account needs a password that is hard to guess. While you type, the box turns from red through orange to green. Common passwords, keyboard runs like `qwerty`, `1234` sequences, repeated letters, years and your username all count against it. A few words that don't go together, or a longer password, gets it to green.
+
 **Create account is missing.** Registration closes after the first account. Turn it on in *Administration › Server*, or set `STARBOORU_ALLOW_REGISTRATION=true`.
 
 **Everyone hits the sign-in limit at once.** Behind a proxy, set `STARBOORU_TRUST_PROXY=true` so the limits see real client addresses. Turn it on only if the proxy sets `X-Forwarded-For`.
