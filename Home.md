@@ -18,7 +18,8 @@ StarBooru is a self-hosted booru: a private place to keep, tag and search your i
 
 | Guide | What it covers |
 |---|---|
-| [Uploading](Uploading) | Files, folders, web addresses, other boorus |
+| [Uploading](Uploading) | Files, folders, links, pictures dragged from a browser |
+| [Browsing other boorus](Browsing-other-boorus) | Search other sites from inside StarBooru and save what you find |
 | [Searching](Searching) | Every search term, with examples |
 | [Tags](Tags) | Categories, the tag tree, aliases, people in a picture |
 | [Viewing and editing](Viewing-and-editing) | The viewer, keyboard shortcuts, cropping and trimming |

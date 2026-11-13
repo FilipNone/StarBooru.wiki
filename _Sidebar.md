@@ -7,6 +7,7 @@
 
 **Use it**
 - [Uploading](Uploading)
+- [Browsing other boorus](Browsing-other-boorus)
 - [Searching](Searching)
 - [Tags](Tags)
 - [Viewing and editing](Viewing-and-editing)

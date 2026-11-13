@@ -32,4 +32,4 @@ If the site is on your home network and you aren't an admin, the import can't re
 
 ## A few posts instead of a library
 
-To pick individual posts from a site, use *Upload › Other boorus*. See [Uploading](Uploading).
+To pick individual posts from a site, use the *Boorus* tab. See [Browsing other boorus](Browsing-other-boorus).
