@@ -40,5 +40,6 @@ Your sign-in lasts 90 days. *Settings* lists your signed-in devices, where you c
 - **Desktop and Android:** thumbnails and the images you've opened are kept on disk, so they open at once. *Settings* sets the limit (512 MB by default) and can clear it. Videos and originals over 64 MiB stream from the server.
 - **Android:** colours follow your wallpaper on Android 12 and newer. *Battery saver* stops videos from starting by themselves, skips loading ahead and shortens animations. By default it turns on at 20% battery when not charging, and when the system asks to save data.
 - **Tablets and laptops:** *Settings › Hand* moves the side navigation and the viewer's tools to the left or right.
+- **Phones:** the arrow that takes the gallery back to its top sits above the bottom bar, on the side *Settings › Hand* picks: the right, unless you choose the left. On bigger screens it sits in the middle.
 
 Not available yet: in-app updates, sync, offline use, and keeping your sign-in in the system keyring. On the desktop the token is stored in your user config folder.
