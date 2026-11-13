@@ -71,6 +71,7 @@ cargo install dioxus-cli@0.7.10 --locked
 
 cargo build --release -p starbooru-server
 dx bundle --web --release -p starbooru-app --out-dir dist
+./target/release/starbooru-server precompress dist/public
 
 export DATABASE_URL=postgres://starbooru:password@127.0.0.1:5432/starbooru
 export STARBOORU_SECRET=at-least-32-characters-kept-the-same
@@ -79,6 +80,8 @@ STARBOORU_WEB_DIR=$PWD/dist/public ./target/release/starbooru-server
 ```
 
 The database user must be able to add the `pg_trgm` extension, which on PostgreSQL 13 and newer means owning the database. Migrations run by themselves at startup.
+
+The `precompress` line is optional. It writes a compressed copy beside each file of the web app, and the server sends those as they are, which makes the first visit a smaller download. Without them the server compresses each file as it sends it. The Docker image and the server package already have them.
 
 These are optional. Each feature turns itself off or falls back if its tool is missing:
 

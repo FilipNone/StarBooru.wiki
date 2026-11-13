@@ -22,6 +22,10 @@
 
 **A sideways photo can't be cropped.** Posts uploaded before EXIF orientation was supported keep their old size and thumbnail. Turning the picture still works.
 
+## Speed
+
+**Scrolling or opening a post stutters.** Set *Settings › Appearance › Effects* to *Reduced*. The frosted glass, the entrance of new thumbnails and the glow behind a picture are what a small or old device pays most for. *Automatic* does this by itself after the gallery has stuttered a few times, so a device that only struggles now and then may still be on full effects.
+
 ## Signing in
 
 **"Too many attempts."** After 10 failed sign-ins in 15 minutes, an account has to wait, even with the right password.

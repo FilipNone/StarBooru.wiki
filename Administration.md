@@ -34,6 +34,6 @@ See the [HTTP API](https://github.com/FilipNone/StarBooru/blob/main/docs/api.md)
 
 ## Your own account
 
-*Settings* also holds your theme, accent colour (a preset, or any colour from the picker's wheel or a hex value) and language, your password, and a list of signed-in devices. Changing your password signs out your other devices. While you type a new password, the box turns from red to green to show how hard it is to guess.
+*Settings* also holds your theme, accent colour (a preset, or any colour from the picker's wheel or a hex value) and language, your password, and a list of signed-in devices. *Effects*, under *Appearance*, sets how much the app draws on this device: *Reduced* shows plain surfaces in place of the frosted glass and leaves out the entrance of new thumbnails and the glow behind a picture. *Automatic*, the default, switches to that by itself once scrolling has stuttered a few times, and *Full* keeps everything. Changing your password signs out your other devices. While you type a new password, the box turns from red to green to show how hard it is to guess.
 
 Sign-ins are limited: after 10 failures in 15 minutes an account has to wait, even with the right password.

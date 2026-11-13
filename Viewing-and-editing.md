@@ -21,7 +21,7 @@ On a phone, swipe for the previous or next post and pinch to zoom.
 - **Votes:** thumbs up or down. `order:score` sorts by them.
 - **Download:** saves the original file.
 - **Share:** makes a link. See [Sharing](Sharing).
-- **Related:** up to 12 posts that share the rarer tags or look alike.
+- **Related:** up to 12 posts that share the rarer tags or look alike. They appear once the picture above has loaded.
 
 Big images open as a smaller copy, and switch to the original when you zoom in or choose *Show original*. *Settings* can always open originals instead.
 
